@@ -11,7 +11,6 @@ comparant deux protocoles de détoxification aux opiacés sur 14 jours :
 | NIDA-CTN-0001 | Hospitalisé (*inpatient*) |
 | NIDA-CTN-0002 | Ambulatoire (*outpatient*) |
 
-Auteure : **Nedah ASAS**
 
 ## Contenu du dépôt
 
