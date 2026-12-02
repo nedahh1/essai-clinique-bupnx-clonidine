@@ -65,24 +65,15 @@ Les deux bras sont comparables à l'inclusion (âge moyen 37,4 vs 39,3 ans ; 69 
 **Conclusion :** la Buprénorphine/Naloxone est supérieure à la Clonidine en rétention comme en
 succès thérapeutique. L'hospitalisation améliore la rétention quel que soit le traitement.
 
-## Reproduire l'analyse
+## Consulter le notebook
 
-```bash
-git clone <url-du-depot>
-cd <nom-du-depot>
-python -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
-```
+Le notebook est enregistré avec ses résultats : le flow chart, les tableaux et la figure s'affichent
+directement sur GitHub, sans rien exécuter.
 
-Télécharger ensuite les fichiers CSV (voir [`data/README.md`](data/README.md)), les placer à côté du
-notebook, puis :
-
-```bash
-jupyter notebook analyse_essai_clinique.ipynb
-```
-
-Le notebook a été écrit sous Google Colab : la cellule `!pip install tableone` peut être ignorée
-si les dépendances sont déjà installées.
+Les données ne sont pas incluses dans ce dépôt, mais elles sont disponibles sur le NIDA Data Share
+(voir [`data/README.md`](data/README.md)). Le notebook a été exécuté sur Google Colab : pour le
+réexécuter, il faut télécharger les fichiers CSV puis les importer dans la session Colab. Les
+bibliothèques utilisées sont listées dans [`requirements.txt`](requirements.txt).
 
 ## Source des données
 
